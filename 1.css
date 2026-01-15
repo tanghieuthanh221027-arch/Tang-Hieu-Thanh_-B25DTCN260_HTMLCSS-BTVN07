@@ -1,0 +1,28 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.banner{
+    width:100%;
+    height:150px;
+    border:1px solid black;
+    text-align:center;
+}
+
+.banner h2{
+    background-color: aqua;
+    padding:20px 10px;
+    margin:0;
+}
+
+.banner p{
+    margin-top:30px;
+    font-style: italic;
+}
+
+.tagline{
+    text-decoration: underline;
+    text-decoration-style: dotted;
+}

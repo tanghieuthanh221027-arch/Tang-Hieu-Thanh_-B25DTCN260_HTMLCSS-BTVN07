@@ -1,0 +1,18 @@
+.container{
+    width:800px;
+    background-color: aliceblue;
+}
+
+.service{
+    border:1px solid black;
+    display:inline-block;
+    width:250px;
+    border-radius: 10px;
+    text-align: center;
+    vertical-align: top;
+    background-color: white;;
+}
+
+h2{
+    color:aqua;
+}

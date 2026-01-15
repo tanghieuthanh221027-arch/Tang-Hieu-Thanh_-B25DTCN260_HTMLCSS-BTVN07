@@ -1,0 +1,144 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.title{
+    border:1px solid white;
+    border-radius: 20px;
+    padding:10px ;
+    display:inline-block;
+    font-size: 20px;
+}
+
+
+section{
+    background:linear-gradient(to right, #092349 , #243d62 , #125cbc , #1050a5);
+    width:100%;
+    margin:0 auto;
+    color:white;
+}
+
+.container{
+    width: min(1000px, 80%);
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.header h1{
+    font-size:50px;
+}
+
+.header p{
+    border:1px solid black;
+    width:1200px;
+    border-style:none;
+}
+
+.menu a{
+    text-decoration: none;
+    display:inline-block;
+    border:1px solid rgb(16, 46, 196);
+    border-radius: 20px;
+    background-color:#1a73e8;
+    color:white;
+    padding:10px 20px;
+    cursor:pointer;
+    transition:all 0.25s ease;
+}
+
+.menu a:hover{
+    transform:translateY(-2px);
+}
+
+.see{
+    background-color:#1a73e8;
+}
+
+.see:hover{
+    background-color: #5c6a7f;
+
+}
+.stat{
+    display: inline-block;
+    width:100px;
+    border-radius: 20px;
+    background-color:#213d65;
+    border:1px solid #ffffff33;
+    padding:14px 16px;
+    width:180px;
+    transition:all 0.25s ease;
+}
+
+.stat:hover{
+    transform:translateY(-4px);
+}
+
+.num{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+main{
+    padding:48px 50px;
+    font-size: 15px;
+}
+
+main p{
+    opacity:0.75;
+}
+
+.ctn{
+    width: min(1000px, 80%);
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.service{
+    border:1px solid #e0e0e0;
+    background-color: #14203314;
+    border-radius: 20px;
+    padding:10px 20px;
+    position:relative;
+    max-width: 800px;
+    transition:all 0.1s ease;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+}
+
+.service:hover{
+    transform:translateY(-5px);
+
+}
+
+.service li {
+    opacity:0.75;
+}
+
+.service .hot{
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    background-color: #c6d2e1;
+    color: #1a73e8;
+    padding: 6px 1px;
+    border-radius: 20px;
+    border:1px solid #114a97;
+    font-weight: bold;
+    font-size: small;
+}
+
+footer{
+    width: min(1000px, 80%);
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+
+
+
+
+
+
+
